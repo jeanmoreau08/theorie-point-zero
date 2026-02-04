@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Théorie du Point Zéro</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    /* Variables couleurs */
+    :root {
+      --cosmic-blue: #1A1F71;
+      --nebula-purple: #6C33A1;
+      --star-white: #F5F5F5;
+      --radiant-gold: #FFD166;
+      --deep-space-black: #0B0C10;
+    }
+
+    /* Reset simple */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: var(--star-white);
+      background-color: var(--cosmic-blue);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: var(--star-white); }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: var(--deep-space-black);
+    }
+
+    header .logo {
+      font-family: 'Cinzel', serif;
+      font-size: 1.8rem;
+      color: var(--nebula-purple);
+    }
+
+    nav a {
+      margin-left: 30px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--radiant-gold);
+      text-shadow: 0 0 8px var(--radiant-gold);
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 80vh;
+      background: linear-gradient(180deg, var(--cosmic-blue), var(--nebula-purple));
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px var(--star-white);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin-bottom: 30px;
+    }
+
+    .hero .cta {
+      padding: 12px 30px;
+      background-color: var(--nebula-purple);
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: var(--star-white);
+      cursor: pointer;
+      box-shadow: 0 0 15px var(--radiant-gold);
+      transition: all 0.3s;
+    }
+
+    .hero .cta:hover {
+      box-shadow: 0 0 25px var(--radiant-gold);
+      background-color: var(--radiant-gold);
+      color: var(--deep-space-black);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 50px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section:nth-child(even) {
+      background-color: var(--deep-space-black);
+    }
+
+    section h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--nebula-purple);
+    }
+
+    section p {
+      margin-bottom: 15px;
+    }
+
+    /* Citations */
+    .quote {
+      border-left: 4px solid var(--radiant-gold);
+      padding-left: 15px;
+      margin: 20px 0;
+      font-style: italic;
+      color: var(--star-white);
+      box-shadow: 0 0 8px var(--radiant-gold);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--deep-space-black);
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: var(--star-white);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      section { padding: 50px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Point Zéro</div>
+    <nav>
+      <a href="#introduction">Introduction</a>
+      <a href="#sections">Concepts</a>
+      <a href="#conclusion">Conclusion</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>La Théorie du Point Zéro</h1>
+    <p>Explorer la conscience et l’identité au-delà du genre, de la biologie et de la culture. Une vision philosophique de l’existence et de ses avatars à travers l’univers.</p>
+    <button class="cta">Découvrir la théorie</button>
+  </section>
+
+  <!-- Sections -->
+  <section id="introduction">
+    <h2>Introduction</h2>
+    <p>La théorie du Point Zéro propose de repenser l’identité, le genre et la conscience. Elle considère la conscience comme fondamentale, indépendante de toute forme, et explore la continuité de l’existence à travers différentes incarnations.</p>
+    <div class="quote">« L’identité n’est pas additive, elle est émergente. »</div>
+  </section>
+
+  <section id="sections">
+    <h2>Concepts clés</h2>
+    <p>Le genre est attribué avant la conscience et n’est pas une essence, mais une condition initiale. La conscience précède le corps, le genre et l’espèce.</p>
+    <p>Astrogab représente une conscience hors du terrestre, non genrée et non biologique. Le Point Zéro est l’état originel et universel de toute conscience, servant de source et de base de retour après chaque incarnation.</p>
+    <div class="quote">« La mort n’est pas une fin, mais une transition vers le Point Zéro. »</div>
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusion</h2>
+    <p>La théorie du Point Zéro offre une perspective où l’identité humaine est une interface temporaire et la conscience est universelle. Elle invite à repenser notre existence au-delà des contraintes de la naissance et du corps.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Théorie du Point Zéro | Tous droits réservés
+  </footer>
+
+</body>
+</html>
